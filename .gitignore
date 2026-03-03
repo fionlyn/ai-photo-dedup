@@ -35,3 +35,4 @@ htmlcov/
 models/
 *.pt
 *.onnx
+.github/workflows/
