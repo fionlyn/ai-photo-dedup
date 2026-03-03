@@ -265,3 +265,12 @@ If this project saved your disk space, give it a ⭐!
 <p align="center">
   Made with ❤️ by the AI Photo Dedup community
 </p>
+
+## 🔥 Why AI Photo Dedup?
+
+| Pain Point | Our Solution |
+|------------|-------------|
+| "I have 50GB of photos and half are duplicates" | Scan 10K+ photos in under 60 seconds |
+| "Some duplicates have different sizes/filters" | CLIP AI catches semantically similar photos |
+| "I'm afraid of losing the wrong photo" | Safe-by-default: trash, never delete |
+| "I just want it to work" | One command: `ai-photo-dedup scan ~/Pictures --clean` |
