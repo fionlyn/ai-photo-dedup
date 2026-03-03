@@ -61,9 +61,9 @@ dev = [
 ai-photo-dedup = "ai_photo_dedup.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/YOUR_USERNAME/ai-photo-dedup"
-Repository = "https://github.com/YOUR_USERNAME/ai-photo-dedup"
-Issues = "https://github.com/YOUR_USERNAME/ai-photo-dedup/issues"
+Homepage = "https://github.com/fionlyn/ai-photo-dedup"
+Repository = "https://github.com/fionlyn/ai-photo-dedup"
+Issues = "https://github.com/fionlyn/ai-photo-dedup/issues"
 
 [tool.ruff]
 line-length = 100

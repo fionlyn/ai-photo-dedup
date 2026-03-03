@@ -5,7 +5,7 @@ Thanks for your interest in contributing! 🎉
 ## How to Contribute
 
 ### Bug Reports
-- Use the [issue tracker](https://github.com/YOUR_USERNAME/ai-photo-dedup/issues)
+- Use the [issue tracker](https://github.com/fionlyn/ai-photo-dedup/issues)
 - Include: OS, Python version, steps to reproduce, expected vs actual behavior
 
 ### Feature Requests
@@ -25,7 +25,7 @@ Thanks for your interest in contributing! 🎉
 ## Development Setup
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ai-photo-dedup.git
+git clone https://github.com/fionlyn/ai-photo-dedup.git
 cd ai-photo-dedup
 python -m venv .venv
 source .venv/bin/activate

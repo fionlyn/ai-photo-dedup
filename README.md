@@ -60,7 +60,7 @@ pip install ai-photo-dedup
 Or install from source:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ai-photo-dedup.git
+git clone https://github.com/fionlyn/ai-photo-dedup.git
 cd ai-photo-dedup
 pip install -e ".[all]"
 ```
@@ -228,7 +228,7 @@ We love contributions! See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
 
 ```bash
 # Development setup
-git clone https://github.com/YOUR_USERNAME/ai-photo-dedup.git
+git clone https://github.com/fionlyn/ai-photo-dedup.git
 cd ai-photo-dedup
 pip install -e ".[dev]"
 
